@@ -1,0 +1,5 @@
+This project focuses on the synthesis and modification of cerium oxide (CeO₂) nanoparticles using both metal doping and plant-mediated green synthesis techniques. The study explores two approaches: iron-doped cerium nanoparticles to enhance catalytic and antioxidant properties, and hibiscus-assisted green synthesis of cerium nanoparticles, which provides an eco-friendly alternative to traditional chemical synthesis methods.
+
+In the first part of the project, iron doping was introduced into cerium oxide nanoparticles to modify their structural and functional properties. Metal doping can improve the redox behavior, catalytic activity, and biomedical potential of cerium nanoparticles. The process involves controlled mixing of cerium precursors with iron salts followed by synthesis and stabilization of the nanoparticles.
+
+The second part of the project uses hibiscus plant extract as a biological reducing and stabilizing agent for nanoparticle synthesis. The phytochemicals present in hibiscus, such as flavonoids and phenolic compounds, help reduce metal ions and stabilize the nanoparticles, making the process environmentally friendly and cost-effective.
